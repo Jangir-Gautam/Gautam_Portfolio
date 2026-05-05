@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+
+</head>
+
+<body>
+    <div class="scroll-up-btn">
+        <i class="fas fa-angle-up"></i>
+    </div>
+    <nav class="navbar">
+        <div class="max-width">
+            <div class="logo"><a href="#home">Gautam <span>Jangir</span></a></div>
+            <ul class="menu">
+                <li><a href="#home" class="menu-btn">Home</a></li>
+                <li><a href="#about" class="menu-btn">About</a></li>
+                <li><a href="#projects" class="menu-btn">Projects</a></li>
+                <li><a href="#skills" class="menu-btn">Skills</a></li>
+                <li><a href="#contact" class="menu-btn">Contact</a></li>
+                <li><a href="#" class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></a></li>
+            </ul>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- home section start -->
+    <section class="home" id="home">
+        <div class="max-width">
+            <div class="home-content">
+                <div class="text-1">Hello, my name is</div>
+                <div class="text-2">Gautam Jangir</div>
+                <div class="text-3">And I'm a <span class="typing1">Nitian</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about section start -->
+    <section class="about" id="about">
+        <div class="max-width">
+            <h2 class="title">About me</h2>
+            <div class="about-content">
+                <div class="column left">
+                    <img src="./images/Gautam1.jpeg" alt="Gautam">
+                </div>
+                <div class="column right">
+                    <div class="text">I'm Gautam Jangir</div>
+                    <p> I am a Software Engineer and aspiring SDE based in Bengaluru. I have experience building
+                        FinTech, IoT, and Computer Vision projects.
+                        My technical skills include JavaScript, Java, Python, SQL, C++, Node.js, MongoDB, OOPs, and
+                        DBMS.
+                        I am always curious to learn how things actually work, and I'm currently expanding my backend
+                        knowledge with Spring Boot.
+                    </p>
+                    <a href="./G_Resume.pdf" target="_blank">Resume</a>
+                    <a href="https://www.linkedin.com/in/gautam-jangir-8b9060223/" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/Jangir-Gautam" target="_blank">Github</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- project section start -->
+    <section class="projects" id="projects">
+        <div class="max-width">
+            <h2 class="title">My Projects</h2>
+            <div class="serv-content">
+                <div class="card">
+                    <div class="box">
+                        <i class="fas fa-solid fa-wind"></i>
+                        <a href="https://github.com/Jangir-Gautam/Modern_Air_Quality_Monitoring_System" target="_blank">
+                            <div class="text">Air Quality Monitoring</div>
+                        </a>
+                        <p>Modern Air Quality Monitoring System utilizing IoT sensors to track and visualize
+                            environmental data.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="box">
+                        <i class="fas fa-solid fa-hands"></i>
+                        <a href="https://github.com/Jangir-Gautam/Sign2Text" target="_blank">
+                            <div class="text">Sign2Text</div>
+                        </a>
+                        <p>An application designed to translate sign language gestures into text.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="box">
+                        <i class="fas fa-solid fa-code"></i>
+                        <a href="https://github.com/Jangir-Gautam/Portfolio" target="_blank">
+                            <div class="text">Portfolio </div>
+                        </a>
+                        <p>Various frontend projects showcasing modern HTML, CSS, and JavaScript skills.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- skills section start -->
+    <section class="skills" id="skills">
+        <div class="max-width">
+            <h2 class="title">My skills</h2>
+            <div class="skills-content">
+
+                <!-- --------------- Column 1 ----------------- -->
+                <div class="column left">
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> JavaScript</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> Python</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> Java</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> C++</span></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ------------- Column 2 ---------------------- -->
+                <div class="column right">
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> Node.js</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> MongoDB</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> SQL / DBMS</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> Spring Boot</span></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ------------- Column 3 ------------------------- -->
+                <div class="column right1">
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> HTML</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> CSS</span></i>
+                        </div>
+                    </div>
+                    <!--                     <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span></span></i>
+                        </div>
+                    </div> -->
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> OOPs</span></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- -------------- Column 4 -------------------------------- -->
+                <!--                 <div class="column right2">
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> CSS</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> Figma</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> API</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> UI</span></i>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <div class="info">
+                            <i class="fas fa-circle"><span> Adobe Express</span></i>
+                        </div>
+                    </div>
+            </div> -->
+            </div>
+    </section>
+
+
+    <!-- contact section start -->
+    <section class="contact" id="contact">
+        <div class="max-width">
+            <h2 class="title">Contact me</h2>
+            <div class="contact-content">
+                <div class="column left">
+                    <div class="text">Get in Touch</div>
+                    <p></p>
+                    <div class="icons">
+                        <div class="row">
+                            <i class="fas fa-user"></i>
+                            <div class="info">
+                                <div class="head">Name</div>
+                                <div class="sub-title">Gautam Jangir</div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="info">
+                                <div class="head">Address</div>
+                                <div class="sub-title">Flat no 304, MSR Blue Petal, Sarjapura, Bengaluru</div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <i class="fas fa-envelope"></i>
+                            <div class="info">
+                                <div class="head">Email</div>
+                                <div class="sub-title">aasaliyagoutam@gmail.com</div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <i class="fas fa-phone"></i>
+                            <div class="info">
+                                <div class="head">Number</div>
+                                <div class="sub-title">+91 7014782175</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+    </section>
+
+    <!-- footer section start -->
+    <footer>
+        <span>Created By Gautam Jangir</a> | <span class="far fa-copyright"></span> 2024 All rights reserved.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
